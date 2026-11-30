@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- color-scheme avisa al motor de que la página admite modo oscuro; sin él, el
+         lienzo, los controles y las barras se quedan claros diga lo que diga el sistema. -->
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f8fc" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1120" />
+    <!-- iOS trata estas etiquetas como las señales de app instalada -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="LeeVCE" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>LeeVCE — Abrir ficheros de examen .vce</title>
+    <script type="module" crossorigin src="./assets/index-app-es.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CsV4_8SX.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <!-- Lo que se ve mientras llega el bundle; React lo sustituye al montar. -->
+    <div id="root">
+      <main style="max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.6">
+        <h1>LeeVCE</h1>
+        <p>
+          Abre ficheros de examen de práctica <code>.vce</code> en el navegador, en Mac, Linux,
+          Windows, iPhone y Android. Funciona sin conexión una vez cargado, y tus respuestas,
+          puntuaciones y progreso se quedan en tu dispositivo.
+        </p>
+        <p>
+          No aloja contenido de exámenes: importas ficheros que ya tienes. Cargando la
+          aplicación&hellip;
+        </p>
+      </main>
+    </div>
+  </body>
+</html>

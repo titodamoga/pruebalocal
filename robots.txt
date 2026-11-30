@@ -1,0 +1,5 @@
+# Se deja rastrear a propósito: el bloqueo que se usa es el meta robots "noindex"
+# del index.html, y para que el buscador lo lea tiene que poder entrar.
+# Un Disallow: / aquí impediría leerlo y la URL podría seguir apareciendo suelta.
+User-agent: *
+Disallow:
